@@ -1,21 +1,35 @@
-.gradle
-**/build/
-!**/src/**/build/
+# Gradle
+.gradle/
+.gradle-local/
+.gradle-user-home/
+build/
+build_temp/
 
-# Ignore Gradle GUI config
-gradle-app.setting
+# Fabric Loom
+runs/
+run/
+run-data/
+SRG/
 
-# Avoid ignoring Gradle wrapper jar file (.jar files are usually ignored)
-!gradle-wrapper.jar
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+checkstyleidea.tmp/
 
-# Avoid ignore Gradle wrapper properties
-!gradle-wrapper.properties
+# Compiled & output
+out/
+bin/
+tmp/
 
-# Cache of project
-.gradletasknamecache
+# JVM & logs
+*.log
+*.hprof
+derby.log
+hs_err_pid*
+replay_pid*
 
-# Eclipse Gradle plugin generated files
-# Eclipse Core
-.project
-# JDT-specific (Eclipse Java Development Tools)
-.classpath
+# Optional but useful for cross-platform
+.gitattributes
